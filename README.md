@@ -19,8 +19,8 @@ The project integrates multiple features including **art piece sales through auc
 ## 🏗️ Tech Stack
 **Frontend:** Angular (TypeScript, HTML, CSS)  
 **Backend:** Spring Boot (Java, REST API, GraphQL)  
-**Database:** MySQL (Standalone)  
-**Tools & Frameworks:** IntelliJ IDEA, VS Code, SonarQube, JUnit, Heroku/AWS for deployment  
+**Database:** MySQL 
+**Tools & Frameworks:** IntelliJ IDEA, VS Code, SonarQube, JUnit
 
 ---
 
